@@ -6,7 +6,9 @@ To get started with PyTorch, you can visit the official website and documentatio
 
 You can also install PyTorch using pip or conda. Here's an example of how to install PyTorch using pip:
 
-```pip install torch```
+```
+pip install torch
+```
 
 # Key Features of PyTorch
 PyTorch offers a number of key features that make it a popular choice for machine learning:
