@@ -12,7 +12,8 @@ The schedule for the event will be as follows:
 - Tuesday: Workshop continues
 - Wednesday: Networking session and guest speaker
 - Thursday: Hackathon 
-- Friday: Final presentations and award ceremony
+- Friday: Hackaton continus until 5pm
+- Friday 5pm: Final presentations and award ceremony
 
 # Prizes
 The top three teams will receive cash prizes and the opportunity to present their solutions at the Astromatic2023 conference. All participants will receive a certificate of participation.
