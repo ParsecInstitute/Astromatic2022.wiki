@@ -7,13 +7,13 @@ The hackathon will take place on [Date] and will be hosted online. Participants 
 Schedule
 The schedule for the event will be as follows:
 
-[Time]: Introduction and keynote speaker
-[Time]: Workshop on machine learning techniques
-[Time]: Start of the hackathon
-[Time]: Networking session and guest speaker
-[Time]: Hackathon continues
-[Time]: Final presentations and judging
-[Time]: Award ceremony
+- [Time]: Introduction and keynote speaker
+- [Time]: Workshop on machine learning techniques
+- [Time]: Start of the hackathon
+- [Time]: Networking session and guest speaker
+- [Time]: Hackathon continues
+- [Time]: Final presentations and judging
+- [Time]: Award ceremony
 
 # Prizes
 The top three teams will receive cash prizes and the opportunity to present their solutions at the Astromatic2023 conference. All participants will receive a certificate of participation.
