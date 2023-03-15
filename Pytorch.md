@@ -17,7 +17,7 @@ PyTorch offers a number of key features that make it a popular choice for machin
 
 - GPU Acceleration: PyTorch offers seamless GPU acceleration, which allows you to train and deploy large-scale models on GPUs for faster performance.
 
-- Use Cases for Neural Networks
+# Use Cases for Neural Networks
 Neural networks are widely used in various fields for pattern recognition, classification, regression, and prediction tasks. Here are some specific use cases for using neural networks in astrophysics:
 
 - Computer Vision: Neural networks are used in computer vision applications such as image classification, object detection, and segmentation. Examples include classifying galaxies, detecting stron gravitational lenses and deblending light profile of multiple object in a scene. 
